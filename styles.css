@@ -1,0 +1,54 @@
+body {
+  font-family: Roboto, Arial, Helvetica, sans-serif;
+}
+
+header,
+.hero-section,
+footer {
+  background: #1f2937;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  border: 2px solid green;
+}
+
+.hero-text {
+  border: 2px solid yellow;
+  color: #F9FAF8;
+}
+h1 {
+  font-weight: 900;
+}
+
+button {
+  background: #3882f6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 3px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.hero-image {
+  border: 2px solid red;
+  min-width: 250px;
+  min-height: 100px;
+  align-content: center;
+  padding: 0 10px 0 10px;
+  font-size: 10px;
+  text-align: center;
+}
