@@ -1,5 +1,13 @@
 body {
   font-family: Roboto, Arial, Helvetica, sans-serif;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
 }
 
 header,
@@ -13,8 +21,18 @@ header {
   display: flex;
   justify-content: space-between;
 }
+.header-logo {
+  margin: 15px;
+}
 
+ul{
+  display: flex;
+  list-style: none;
+  padding: 0;
+  gap: 16px;
+}
 a {
+  font-size: 12px;
   text-decoration: none;
   color: white;
 }
@@ -23,14 +41,18 @@ a {
   display: flex;
   align-items: center;
   border: 2px solid green;
+  justify-content: space-around;
 }
 
 .hero-text {
   border: 2px solid yellow;
   color: #F9FAF8;
+  flex: 0 0 370px;
+  margin: 30px 20px 50px 40px;
 }
 h1 {
   font-weight: 900;
+  margin-bottom: 0;
 }
 
 button {
@@ -45,10 +67,50 @@ button {
 
 .hero-image {
   border: 2px solid red;
-  min-width: 250px;
-  min-height: 100px;
+  min-width: 230px;
+  min-height: 130px;
   align-content: center;
   padding: 0 10px 0 10px;
   font-size: 10px;
   text-align: center;
+  background: gray;
+}
+
+footer {
+  padding: 15px;
+  text-align: center;
+  font-size: 12px;
+}
+
+
+.info-section {
+  border: 2px solid red;
+  text-align: center;
+}
+h2 {
+  font-weight: 900;
+  color: #1f2937;
+}
+.box-container {
+  display: flex;
+  border: 2px solid yellow;
+  justify-content: space-evenly;
+}
+.box-content {
+  border: 5px solid lime;
+  align-content: center;
+  margin: 0;
+}
+.box {
+  border: 2px solid blue;
+  box-sizing: border-box;
+  border-radius: 5px;
+  width: 100px;
+  height: 80px;
+}
+.box-text {
+  border: 3px solid palevioletred;
+  text-align: center;
+  font-size: 10px;
+  width: 95px;
 }
