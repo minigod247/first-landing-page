@@ -3,7 +3,6 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
 }
 main {
   flex: 1;
@@ -28,7 +27,7 @@ ul{
   display: flex;
   list-style: none;
   padding: 0;
-  gap: 16px;
+  gap: 26px;
   margin-right: 85px;
 }
 a {
