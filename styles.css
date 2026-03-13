@@ -1,13 +1,13 @@
 body {
-  font-family: Roboto, Arial, Helvetica, sans-serif;
-  height: 100vh;
+  font-family: Roboto, Arial;
+  min-height: 100vh;
   margin: 0;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
 }
 main {
   flex: 1;
+  border: 3px solid goldenrod;
 }
 
 header,
@@ -77,19 +77,16 @@ button {
 }
 
 footer {
-  padding: 15px;
+  padding: 25px;
   text-align: center;
   font-size: 12px;
 }
 
 
-.info-section {
-  border: 2px solid red;
-  text-align: center;
-}
 h2 {
   font-weight: 900;
   color: #1f2937;
+  text-align: center;
 }
 .box-container {
   display: flex;
@@ -113,4 +110,27 @@ h2 {
   text-align: center;
   font-size: 10px;
   width: 95px;
+}
+
+.quote-section {
+  display: flex;
+  border: 2px solid blue;
+  background: #e5e7eb;
+  justify-content: center;
+  min-height: 150px;
+  align-items: center;
+  font-size: 15.3px;
+  flex-direction: column;
+}
+p {
+  border: 2px solid red;
+  width: 350px;
+  color: #1f2937;
+  margin-bottom: 0;
+}
+.quote-credit {
+  border: 2px solid yellow;
+  font-weight: 900;
+  font-size: 10px;
+  margin-left: 200px;
 }
